@@ -36,7 +36,6 @@ The following will be required to run this program
     "eslint-plugin-jsx-a11y": "^6.1.1",
     "eslint-plugin-react": "^7.11.1",
     "install": "^0.12.1",
-    "npm": "^6.4.1",
     "prop-types": "^15.6.2",
     "react": "^16.3.2",
     "react-dom": "^16.3.2",
